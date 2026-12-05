@@ -1,6 +1,6 @@
 # ChatGPT project pipeline
 
-_Last refreshed: 2026-12-05 03:46 UTC_
+_Last refreshed: 2026-12-05 13:07 UTC_
 
 This tracker follows the 20 jobs listed in [PROMPTS.md](PROMPTS.md). It checks the job branches and pull requests in this repository.
 
@@ -37,7 +37,7 @@ _None._
 | B08 | Monopoly exact landing odds + ROI (C) | [PR #14](https://github.com/luisitin/partybox-gpt-drops/pull/14) open for review |
 | B09 | Clue exact deduction engine (C) | [PR #12](https://github.com/luisitin/partybox-gpt-drops/pull/12) open for review |
 | B11 | Rummikub validator + best play (C) | [PR #7](https://github.com/luisitin/partybox-gpt-drops/pull/7) open for review |
-| B12 | Ticket to Ride USA data + longest path (R+C) | [PR #19](https://github.com/luisitin/partybox-gpt-drops/pull/19) open for review |
+| B12 | Ticket to Ride USA data + longest path (R+C) | [PR #27](https://github.com/luisitin/partybox-gpt-drops/pull/27) open for review |
 | B13 | 1,000 verified trivia questions (R) | [PR #28](https://github.com/luisitin/partybox-gpt-drops/pull/28) open for review |
 | B14 | 600 comedy prompts + 600 "most likely to" (R) | [PR #13](https://github.com/luisitin/partybox-gpt-drops/pull/13) open for review |
 | B15 | 120 original SVG game icons (C) | [PR #10](https://github.com/luisitin/partybox-gpt-drops/pull/10) open for review |
